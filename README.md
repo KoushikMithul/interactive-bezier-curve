@@ -164,7 +164,6 @@ position += velocity × deltaTime
 
 ```
 .
-├── Assignment.txt                              # Original assignment description
 ├── index.html                                  # Main HTML file with canvas and styling
 ├── bezier.js                                   # Complete implementation (math, physics, rendering)
 ├── README.md                                   # This file (project documentation)
