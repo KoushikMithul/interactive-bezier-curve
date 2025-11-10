@@ -168,7 +168,7 @@ position += velocity × deltaTime
 ├── index.html                                  # Main HTML file with canvas and styling
 ├── bezier.js                                   # Complete implementation (math, physics, rendering)
 ├── README.md                                   # This file (project documentation)
-└── Screen Recording 2025-11-10 at 12.34.27 PM.mov  # Demo video showing interactivity
+└── bezier-curve-demo.mov                       # Demo video showing interactivity
 ```
 
 ## Mathematical Verification
